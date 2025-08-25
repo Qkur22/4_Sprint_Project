@@ -3,10 +3,10 @@ package page;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
-public class OrderPage2nd {
+public class OrderTimeRentPage {
     private WebDriver driver;
 
-    public OrderPage2nd(WebDriver driver) {
+    public OrderTimeRentPage(WebDriver driver) {
         this.driver = driver;
     }
 
@@ -25,33 +25,33 @@ public class OrderPage2nd {
     // Кнопка "Да" в окне подтверждения заказа
     public By AgreedButton = By.xpath("//*[@id=\"root\"]/div/div[2]/div[5]/div[2]/button[2]");
 
-    // Кнопка "Посмотреть статус" в окне об успешном создании заказа (подразумевает наличие окна об успешном создании заказа)
+    //Кнопка "Посмотреть статус" в окне об успешном создании заказа
     public By ButtonInSuccessfulOrderWindow = By.className("Order_NextButton__1_rCA");
 
     // Метод ввода данных в поле "Когда привезти самокат
-    public void SetDate (String MyDate){
+    public void setDate (String MyDate){
         driver.findElement(Date).sendKeys(MyDate);
     }
 
     // Метод выбора срока аренды в поле "Срок аренды"
-    public void SetRentalPeriod () {
+    public void setRentalPeriod () {
         driver.findElement(RentalPeriod).click();
         driver.findElement(TwoDaysRent).click();
     }
 
     // Метод нажатия на кнопку "Заказать"
-    public void ClickOrderButton() {
+    public void сlickOrderButton() {
         driver.findElement(OrderButton).click();
     }
 
     // Метод нажатия на кнопку "Да" в окне подтверждения заказа
-    public void ClickAgreedButton() {
+    public void сlickAgreedButton() {
         driver.findElement(AgreedButton).click();
     }
 
-    //Метод проверки наличия открытого окна об успешном создании заказа
-    public void checkSuccessfulOrderWindow() {
-        driver.findElement(ButtonInSuccessfulOrderWindow);
-        System.out.println("Всплывающее окно с успешным созданием заказа обнаружено.");
+    // Метод получения текста кнопки в окне об успешном создании заказа
+    public String getTextButton() {
+        String HeaderText = driver.findElement(ButtonInSuccessfulOrderWindow).getText();
+        return HeaderText;
     }
 }

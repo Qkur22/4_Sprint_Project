@@ -2,6 +2,8 @@ import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
 
+import static org.junit.Assert.assertEquals;
+
 @RunWith(Parameterized.class)
 public class OrderTests extends BaseTest {
 
@@ -35,17 +37,19 @@ public class OrderTests extends BaseTest {
         mainPage.openPage();
         mainPage.clickCookieButton();
         mainPage.clickUpperOrderButton();
-        orderPage1st.pasteName(MyName);
-        orderPage1st.pasteSurname(MySurname);
-        orderPage1st.pasteAddress(MyAddress);
-        orderPage1st.pasteTelephone(MyTelephone);
-        orderPage1st.pasteStation(MyStation);
-        orderPage1st.clickNextButton();
-        orderPage2nd.SetDate(MyDate);
-        orderPage2nd.SetRentalPeriod();
-        orderPage2nd.ClickOrderButton();
-        orderPage2nd.ClickAgreedButton();
-        orderPage2nd.checkSuccessfulOrderWindow();
+        OrderNamesEctPage.pasteName(MyName);
+        OrderNamesEctPage.pasteSurname(MySurname);
+        OrderNamesEctPage.pasteAddress(MyAddress);
+        OrderNamesEctPage.pasteTelephone(MyTelephone);
+        OrderNamesEctPage.pasteStation(MyStation);
+        OrderNamesEctPage.clickNextButton();
+        OrderTimeRentPage.setDate(MyDate);
+        OrderTimeRentPage.setRentalPeriod();
+        OrderTimeRentPage.сlickOrderButton();
+        OrderTimeRentPage.сlickAgreedButton();
+        String RightHeader = "Посмотреть статус";
+        String ActualHeader = OrderTimeRentPage.getTextButton();
+        assertEquals(RightHeader, ActualHeader);
     }
 
     @Test
@@ -54,16 +58,18 @@ public class OrderTests extends BaseTest {
         mainPage.openPage();
         mainPage.clickCookieButton();
         mainPage.clickLowerOrderButton();
-        orderPage1st.pasteName(MyName);
-        orderPage1st.pasteSurname(MySurname);
-        orderPage1st.pasteAddress(MyAddress);
-        orderPage1st.pasteTelephone(MyTelephone);
-        orderPage1st.pasteStation(MyStation);
-        orderPage1st.clickNextButton();
-        orderPage2nd.SetDate(MyDate);
-        orderPage2nd.SetRentalPeriod();
-        orderPage2nd.ClickOrderButton();
-        orderPage2nd.ClickAgreedButton();
-        orderPage2nd.checkSuccessfulOrderWindow();
+        OrderNamesEctPage.pasteName(MyName);
+        OrderNamesEctPage.pasteSurname(MySurname);
+        OrderNamesEctPage.pasteAddress(MyAddress);
+        OrderNamesEctPage.pasteTelephone(MyTelephone);
+        OrderNamesEctPage.pasteStation(MyStation);
+        OrderNamesEctPage.clickNextButton();
+        OrderTimeRentPage.setDate(MyDate);
+        OrderTimeRentPage.setRentalPeriod();
+        OrderTimeRentPage.сlickOrderButton();
+        OrderTimeRentPage.сlickAgreedButton();
+        String RightHeader = "Посмотреть статус";
+        String ActualHeader = OrderTimeRentPage.getTextButton();
+        assertEquals(RightHeader, ActualHeader);
     }
 }

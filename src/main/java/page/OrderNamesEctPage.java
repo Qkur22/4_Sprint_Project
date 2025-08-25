@@ -3,10 +3,10 @@ package page;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
-public class OrderPage1st {
+public class OrderNamesEctPage {
     private WebDriver driver;
 
-    public OrderPage1st(WebDriver driver) {
+    public OrderNamesEctPage(WebDriver driver) {
         this.driver = driver;
     }
 
@@ -28,6 +28,9 @@ public class OrderPage1st {
     // Кнопка "Далее"
     public By NextButton = By.xpath("//*[@id=\"root\"]/div/div[2]/div[3]/button");
 
+    //Выбор станции метро из выпадающего списка
+    public By StationList = By.xpath("//div[@class='select-search__select']");
+
     // Метод ввода данных в поле "Имя"
     public void pasteName(String MyName) {
         driver.findElement(Name).sendKeys(MyName);
@@ -46,7 +49,7 @@ public class OrderPage1st {
     // Метод выбора станции в поле "Станция метро"
     public void pasteStation(String MyStation) {
         driver.findElement(Station).sendKeys(MyStation);
-        driver.findElement(By.xpath("//div[@class='select-search__select']")).click();
+        driver.findElement(StationList).click();
     }
 
     // Метод ввода данных в поле "Номер телефона"
