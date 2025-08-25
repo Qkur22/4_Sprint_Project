@@ -16,10 +16,10 @@ public class BaseTest {
 
     @Before
     public void startUp() {
-//        WebDriverManager.chromedriver();
-//        driver = new ChromeDriver();
-        WebDriverManager.firefoxdriver();
-        driver = new FirefoxDriver();
+        WebDriverManager.chromedriver();
+        driver = new ChromeDriver();
+//        WebDriverManager.firefoxdriver();
+//        driver = new FirefoxDriver();
         mainPage = new MainPage(driver);
         OrderNamesEctPage = new OrderNamesEctPage(driver);
         OrderTimeRentPage = new OrderTimeRentPage(driver);

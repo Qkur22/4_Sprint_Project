@@ -17,10 +17,10 @@ public class MainPage {
     public By cookieButton = By.className("App_CookieButton__3cvqF");
 
     // Верхняя кнопка "Заказать"
-    public By upperOrderButton = By.xpath("//*[@id=\"root\"]/div/div/div[1]/div[2]/button[1]");
+    public By upperOrderButton = By.xpath("//*[@id=\"root\"]//div[2]/button[1]");
 
     // Нижняя кнопка "Заказать"
-    public By lowerOrderButton = By.xpath("//*[@id=\"root\"]/div/div/div[4]/div[2]/div[5]/button");
+    public By lowerOrderButton = By.xpath("//*[@id=\"root\"]//div[5]/button");
 
     // FAQ-1 "Сколько это стоит? И как оплатить?"
     public By howMuchCostQuestion = By.id("accordion__heading-0");
@@ -86,56 +86,56 @@ public class MainPage {
     // Метод получения текста из ответа FAQ-1
     public String getTextHowMuchCostAnswer() {
         driver.findElement(howMuchCostQuestion).click();
-        String AnswerText = driver.findElement(howMuchCostAnswer).getText();
-        return AnswerText;
+        String answerText = driver.findElement(howMuchCostAnswer).getText();
+        return answerText;
     }
 
     // Метод получения текста из ответа FAQ-2
     public String getTextIWantManyAnswer() {
         driver.findElement(iWantManyQuestion).click();
-        String AnswerText = driver.findElement(iWantManyAnswer).getText();
-        return AnswerText;
+        String answerText = driver.findElement(iWantManyAnswer).getText();
+        return answerText;
     }
 
     // Метод получения текста из ответа FAQ-3
     public String getTextHowCountAnswer() {
         driver.findElement(howCountQuestion).click();
-        String AnswerText = driver.findElement(howCountAnswer).getText();
-        return AnswerText;
+        String answerText = driver.findElement(howCountAnswer).getText();
+        return answerText;
     }
 
     // Метод получения текста из ответа FAQ-4
     public String getTextTodayOrderAnswer() {
         driver.findElement(todayOrderQuestion).click();
-        String AnswerText = driver.findElement(todayOrderAnswer).getText();
-        return AnswerText;
+        String answerText = driver.findElement(todayOrderAnswer).getText();
+        return answerText;
     }
 
     // Метод получения текста из ответа FAQ-5
     public String getTextExtendOrderAnswer() {
         driver.findElement(extendOrderQuestion).click();
-        String AnswerText = driver.findElement(extendOrderAnswer).getText();
-        return AnswerText;
+        String answerText = driver.findElement(extendOrderAnswer).getText();
+        return answerText;
     }
 
     // Метод получения текста из ответа FAQ-6
     public String getTextChargerAnswer() {
         driver.findElement(chargerQuestion).click();
-        String AnswerText = driver.findElement(chargerAnswer).getText();
-        return AnswerText;
+        String answerText = driver.findElement(chargerAnswer).getText();
+        return answerText;
     }
 
     // Метод получения текста из ответа FAQ-7
     public String getTextCanselOrderAnswer() {
         driver.findElement(canselOrderQuestion).click();
-        String AnswerText = driver.findElement(canselOrderAnswer).getText();
-        return AnswerText;
+        String answerText = driver.findElement(canselOrderAnswer).getText();
+        return answerText;
     }
 
     // Метод получения текста из ответа FAQ-8
     public String getTextBeyondMkadAnswer() {
         driver.findElement(beyondMkadQuestion).click();
-        String AnswerText = driver.findElement(beyondMkadAnswer).getText();
-        return AnswerText;
+        String answerText = driver.findElement(beyondMkadAnswer).getText();
+        return answerText;
     }
 }

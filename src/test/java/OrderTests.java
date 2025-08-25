@@ -7,20 +7,20 @@ import static org.junit.Assert.assertEquals;
 @RunWith(Parameterized.class)
 public class OrderTests extends BaseTest {
 
-    private final String MyName;
-    private final String MySurname;
-    private final String MyAddress;
-    private final String MyTelephone;
-    private final String MyStation;
-    private final String MyDate;
+    private final String myName;
+    private final String mySurname;
+    private final String myAddress;
+    private final String myTelephone;
+    private final String myStation;
+    private final String myDate;
 
-    public OrderTests (String MyName, String MySurname, String MyAddress, String MyTelephone, String MyStation,String MyDate){
-        this.MyName = MyName;
-        this.MySurname = MySurname;
-        this.MyAddress = MyAddress;
-        this.MyTelephone = MyTelephone;
-        this.MyStation = MyStation;
-        this.MyDate = MyDate;
+    public OrderTests (String myName, String mySurname, String myAddress, String myTelephone, String myStation,String myDate){
+        this.myName = myName;
+        this.mySurname = mySurname;
+        this.myAddress = myAddress;
+        this.myTelephone = myTelephone;
+        this.myStation = myStation;
+        this.myDate = myDate;
     }
 
     @Parameterized.Parameters
@@ -32,18 +32,18 @@ public class OrderTests extends BaseTest {
     }
 
     @Test
-    public void OrderWithUpperButtonTest() {
+    public void orderWithUpperButtonTest() {
 
         mainPage.openPage();
         mainPage.clickCookieButton();
         mainPage.clickUpperOrderButton();
-        OrderNamesEctPage.pasteName(MyName);
-        OrderNamesEctPage.pasteSurname(MySurname);
-        OrderNamesEctPage.pasteAddress(MyAddress);
-        OrderNamesEctPage.pasteTelephone(MyTelephone);
-        OrderNamesEctPage.pasteStation(MyStation);
+        OrderNamesEctPage.pasteName(myName);
+        OrderNamesEctPage.pasteSurname(mySurname);
+        OrderNamesEctPage.pasteAddress(myAddress);
+        OrderNamesEctPage.pasteTelephone(myTelephone);
+        OrderNamesEctPage.pasteStation(myStation);
         OrderNamesEctPage.clickNextButton();
-        OrderTimeRentPage.setDate(MyDate);
+        OrderTimeRentPage.setDate(myDate);
         OrderTimeRentPage.setRentalPeriod();
         OrderTimeRentPage.сlickOrderButton();
         OrderTimeRentPage.сlickAgreedButton();
@@ -53,18 +53,18 @@ public class OrderTests extends BaseTest {
     }
 
     @Test
-    public void OrderWithLowerButtonTest() {
+    public void orderWithLowerButtonTest() {
 
         mainPage.openPage();
         mainPage.clickCookieButton();
         mainPage.clickLowerOrderButton();
-        OrderNamesEctPage.pasteName(MyName);
-        OrderNamesEctPage.pasteSurname(MySurname);
-        OrderNamesEctPage.pasteAddress(MyAddress);
-        OrderNamesEctPage.pasteTelephone(MyTelephone);
-        OrderNamesEctPage.pasteStation(MyStation);
+        OrderNamesEctPage.pasteName(myName);
+        OrderNamesEctPage.pasteSurname(mySurname);
+        OrderNamesEctPage.pasteAddress(myAddress);
+        OrderNamesEctPage.pasteTelephone(myTelephone);
+        OrderNamesEctPage.pasteStation(myStation);
         OrderNamesEctPage.clickNextButton();
-        OrderTimeRentPage.setDate(MyDate);
+        OrderTimeRentPage.setDate(myDate);
         OrderTimeRentPage.setRentalPeriod();
         OrderTimeRentPage.сlickOrderButton();
         OrderTimeRentPage.сlickAgreedButton();

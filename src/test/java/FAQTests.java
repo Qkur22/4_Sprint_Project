@@ -7,12 +7,12 @@ import static org.junit.Assert.assertEquals;
 @RunWith(Parameterized.class)
 public class FAQTests extends BaseTest {
 
-    private final int AnswerNumber;
-    private final String RightAnswer;
+    private final int answerNumber;
+    private final String rightAnswer;
 
-    public FAQTests (int AnswerNumber, String RightAnswer)  {
-        this.AnswerNumber = AnswerNumber;
-        this.RightAnswer = RightAnswer;
+    public FAQTests (int answerNumber, String rightAnswer)  {
+        this.answerNumber = answerNumber;
+        this.rightAnswer = rightAnswer;
     }
 
     @Parameterized.Parameters
@@ -30,30 +30,30 @@ public class FAQTests extends BaseTest {
     }
 
     @Test
-    public void RightHowMuchCostAnswerTest() {
+    public void rightHowMuchCostAnswerTest() {
         mainPage.openPage();
         mainPage.clickCookieButton();
-        String ActualText="";
+        String actualText="";
 
-        if (AnswerNumber == 1) {
-            ActualText = mainPage.getTextHowMuchCostAnswer();
-        } else if (AnswerNumber == 2) {
-            ActualText = mainPage.getTextIWantManyAnswer();
-        } else if (AnswerNumber == 3) {
-            ActualText = mainPage.getTextHowCountAnswer();
-        } else if (AnswerNumber == 4){
-            ActualText = mainPage.getTextTodayOrderAnswer();
-        } else if (AnswerNumber == 5) {
-            ActualText = mainPage.getTextExtendOrderAnswer();
-        } else if (AnswerNumber == 6) {
-            ActualText = mainPage.getTextChargerAnswer();
-        } else if (AnswerNumber == 7) {
-            ActualText = mainPage.getTextCanselOrderAnswer();
-        } else if (AnswerNumber == 8) {
-            ActualText = mainPage.getTextBeyondMkadAnswer();
+        if (answerNumber == 1) {
+            actualText = mainPage.getTextHowMuchCostAnswer();
+        } else if (answerNumber == 2) {
+            actualText = mainPage.getTextIWantManyAnswer();
+        } else if (answerNumber == 3) {
+            actualText = mainPage.getTextHowCountAnswer();
+        } else if (answerNumber == 4){
+            actualText = mainPage.getTextTodayOrderAnswer();
+        } else if (answerNumber == 5) {
+            actualText = mainPage.getTextExtendOrderAnswer();
+        } else if (answerNumber == 6) {
+            actualText = mainPage.getTextChargerAnswer();
+        } else if (answerNumber == 7) {
+            actualText = mainPage.getTextCanselOrderAnswer();
+        } else if (answerNumber == 8) {
+            actualText = mainPage.getTextBeyondMkadAnswer();
         }
 
-        assertEquals(RightAnswer, ActualText);
+        assertEquals(rightAnswer, actualText);
     }
 
     }
